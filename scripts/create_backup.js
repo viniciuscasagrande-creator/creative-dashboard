@@ -125,7 +125,7 @@ O procedimento de backup geral foi executado de forma abrangente e auditável, c
 ## 4. Verificações de Integridade e Homologação
 
 - [x] Implantações 5.2 (Core/Ledger REST Gateway), 5.3 (Fechamento Financeiro Real por Evento) e 5.4 (Matriz de Gateways, Adquirentes, Bandeiras, Taxas, Liquidações e Auditoria) 100% formalizadas.
-- [x] Todas as 21 suítes de teste de fases homologadas com 100% de sucesso (\`scripts/run_all_phase_tests.js\`).
+- [x] Todas as 21 suítes de teste de fases homologadas com 100% de sucesso (\`scripts/run_all_phase_tests.mjs\`).
 - [x] Suíte dedicada de Fechamento e Gateways (\`test_impl_5_3_5_4_fechamento_gateways.js\`) aprovada com 26/26 testes.
 - [x] Build de produção compilado com sucesso (\`dist/\`) via Vite.
 - [x] Deploy em produção no Firebase Hosting ativo (\`https://financeiropdtnovo.web.app\`).

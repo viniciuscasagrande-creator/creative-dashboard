@@ -2157,23 +2157,6 @@ div:has(> canvas),
     justify-content: space-between !important;
   }
 
-  .mkt-config-pane {
-    padding: 0.5rem !important;
-  }
-
-  #mkt-config-nav {
-    display: flex;
-    flex-direction: row;
-    overflow-x: auto;
-    white-space: nowrap;
-    margin-bottom: 0.75rem;
-  }
-
-  #mkt-config-nav a {
-    padding: 0.5rem 0.75rem !important;
-    font-size: 11px !important;
-  }
-
   /* Responsive select/inputs with fixed pixel widths */
   select[style*="width:"],
   input[style*="width:"] {
