@@ -2,13 +2,13 @@
 
 ## Local Canônico de Salvamento
 O diretório oficial e primário para salvar, atualizar e versionar este projeto é:
-- **Caminho Informado**: `C:\Users\vinad\Desktop\projetos principais\creative-dashboard`
-- **Caminho Físico Resolvido (Windows/OneDrive)**: `C:\Users\vinad\OneDrive\Desktop\projetos principais\creative-dashboard`
+- **Caminho Físico (Windows/OneDrive)**: `C:\Users\vinad\OneDrive\Documentos\projetos principais\creative-dashboard`
+- Não há cópia espelhada: este é o único working tree local do projeto.
 
 ## Regras Obrigatórias para o Agente
-1. **Sincronização / Salvamento Obrigatório**:
-   - Qualquer alteração de código, novos recursos, refatorações, correções de bugs e builds (`dist/`) DEVEM ser salvos diretamente ou espelhados/sincronizados imediatamente com o diretório:
-     `C:\Users\vinad\OneDrive\Desktop\projetos principais\creative-dashboard`
+1. **Salvamento Obrigatório**:
+   - Qualquer alteração de código, novos recursos, refatorações, correções de bugs e builds (`dist/`) DEVEM ser salvos diretamente no diretório:
+     `C:\Users\vinad\OneDrive\Documentos\projetos principais\creative-dashboard`
 2. **Consistência de Versão e Git**:
    - Manter os commits e o working tree do repositório canônico sempre íntegros e atualizados.
 3. **Execução no Windows**:
